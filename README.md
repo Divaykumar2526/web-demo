@@ -1,2 +1,2 @@
 # web-demo
-This is a demo for git &amp; github class.
+This is a Demo for git &amp; github class.
